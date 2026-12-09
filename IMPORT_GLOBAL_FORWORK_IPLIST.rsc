@@ -4584,8 +4584,6 @@ add list=Global-ForWork address=204.152.18.32/27 comment="GLOBAL_FORWORK_IP_LIST
 add list=Global-ForWork address=204.152.18.64/26 comment="GLOBAL_FORWORK_IP_LIST"
 add list=Global-ForWork address=204.152.19.0/24 comment="GLOBAL_FORWORK_IP_LIST"
 add list=Global-ForWork address=204.201.160.0/24 comment="GLOBAL_FORWORK_IP_LIST"
-add list=Global-ForWork address=204.237.186.0/23 comment="GLOBAL_FORWORK_IP_LIST"
-add list=Global-ForWork address=204.237.188.0/24 comment="GLOBAL_FORWORK_IP_LIST"
 add list=Global-ForWork address=204.246.164.0/22 comment="GLOBAL_FORWORK_IP_LIST"
 add list=Global-ForWork address=204.246.168.0/21 comment="GLOBAL_FORWORK_IP_LIST"
 add list=Global-ForWork address=204.246.176.0/20 comment="GLOBAL_FORWORK_IP_LIST"
